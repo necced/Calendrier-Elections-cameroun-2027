@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guide citoyen pour comprendre les élections municipales et législatives au Cameroun : étapes, repères pratiques et liens institutionnels.">
+    <meta name="theme-color" content="#1a5c2e">
+    <title>Élections au Cameroun 2027 — Guide citoyen</title>
+    <style>
+        :root {
+            --primary: #1a5c2e;
+            --primary-light: #2d8a42;
+            --primary-dark: #0d3d1b;
+            --accent: #e8a817;
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text: #212529;
+            --text-muted: #5a5a5a;
+            --border: #dee2e6;
+            --shadow: 0 2px 8px rgba(0,0,0,0.08);
+            --shadow-hover: 0 4px 16px rgba(0,0,0,0.12);
+            --radius: 8px;
+            --transition: 0.2s ease;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-sans);
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        /* Skip link for accessibility */
+        .skip-link {
+            position: absolute;
+            top: -100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius);
+            z-index: 10000;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .skip-link:focus { top: 1rem; }
+
+        /* Navigation */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 60px;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .nav-brand {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--primary);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--primary);
+            margin: 5px 0;
+            transition: var(--transition);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 0.25rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-link {
+            display: block;
+            padding: 0.5rem 0.85rem;
+            color: var(--text);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            border-radius: var(--radius);
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .nav-link:hover, .nav-link:focus {
+            background: var(--primary);
+            color: white;
+            outline: none;
+        }
+
+        .nav-link:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        /* Header */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+
+        .hero-content { max-width: 800px; margin: 0 auto; }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--primary-dark);
+            padding: 0.35rem 1rem;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            opacity: 0.9;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem 1.5rem;
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        .hero-meta-item { display: flex; align-items: center; gap: 0.4rem; }
+
+        /* Main content */
+        main { max-width: 1200px; margin: 0 auto; padding: 2rem 1rem; }
+
+        .section { margin-bottom: 3rem; }
+
+        .section-header {
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .section-title {
+            font-size: clamp(1.4rem, 3vw, 1.8rem);
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        /* Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.25rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+
+        .card-date {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .card-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text);
+            margin-bottom: 0.25rem;
+        }
+
+        .card-desc { color: var(--text-muted); font-size: 0.9rem; }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0.75rem;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, var(--primary) 0%, var(--accent) 100%);
+        }
+
+        .timeline-item {
+            position: relative;
+            padding: 1rem 0 1rem 1.5rem;
+        }
+
+        .timeline-item:last-child { padding-bottom: 0; }
+
+        .timeline-marker {
+            position: absolute;
+            left: -2rem;
+            top: 1.25rem;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--card-bg);
+            border: 3px solid var(--primary);
+            box-shadow: 0 0 0 4px var(--card-bg);
+            z-index: 1;
+        }
+
+        .timeline-date {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+            white-space: nowrap;
+        }
+
+        .timeline-content { font-size: 0.95rem; color: var(--text); }
+
+        /* Table */
+        .table-wrapper { overflow-x: auto; margin: 1rem -1rem; padding: 0 1rem 1rem; }
+
+        table {
+            width: 100%;
+            min-width: 700px;
+            border-collapse: collapse;
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        thead {
+            background: var(--primary);
+            color: white;
+        }
+
+        th, td {
+            padding: 0.85rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        td { font-size: 0.9rem; }
+
+        tbody tr:last-child td { border-bottom: none; }
+
+        tbody tr:hover { background: #f8f9fa; }
+
+        @media (max-width: 640px) {
+            th, td { padding: 0.6rem 0.5rem; font-size: 0.8rem; }
+        }
+
+        /* Actors grid */
+        .actors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        .actor-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.25rem;
+        }
+
+        .actor-role {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .actor-desc { color: var(--text-muted); font-size: 0.9rem; }
+
+        /* FAQ */
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            margin-bottom: 0.75rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 1rem 1.25rem;
+            background: none;
+            border: none;
+            text-align: left;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .faq-question:hover { background: #f8f9fa; }
+
+        .faq-question:focus { outline: 2px solid var(--primary); outline-offset: -2px; }
+
+        .faq-icon {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            transition: transform var(--transition);
+        }
+
+        .faq-item.open .faq-icon { transform: rotate(180deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.open .faq-answer {
+            padding: 0 1.25rem 1rem;
+            max-height: 500px;
+        }
+
+        .faq-answer p { color: var(--text-muted); margin-bottom: 0.5rem; }
+        .faq-answer p:last-child { margin-bottom: 0; }
+
+        /* Warning box */
+        .warning-box {
+            background: #fff8e1;
+            border: 1px solid #ffe082;
+            border-left: 4px solid var(--accent);
+            border-radius: var(--radius);
+            padding: 1.25rem;
+            color: #5d4e00;
+        }
+
+        .warning-title {
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Citizen learning aids */
+        .learning-note {
+            margin-bottom: 2rem;
+            padding: 1.25rem;
+            border: 2px solid #b7d8c0;
+            border-radius: var(--radius);
+            background: #edf7ef;
+            color: #173d22;
+        }
+
+        .learning-note strong { color: var(--primary-dark); }
+
+        .concept-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .concept-card {
+            padding: 1.25rem;
+            border-radius: var(--radius);
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--accent);
+            box-shadow: var(--shadow);
+        }
+
+        .concept-card h3 { color: var(--primary); margin-bottom: 0.4rem; }
+        .concept-card p { color: var(--text-muted); }
+
+        .quiz {
+            padding: 1rem 1.25rem;
+            border: 1px solid #f0d48a;
+            border-radius: var(--radius);
+            background: #fff8e1;
+        }
+
+        .quiz summary {
+            color: #5d4e00;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .quiz p { margin-top: 0.75rem; color: var(--text); }
+
+        .official-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 0.75rem;
+        }
+
+        .official-link {
+            display: block;
+            padding: 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: var(--card-bg);
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .official-link:hover, .official-link:focus-visible {
+            border-color: var(--primary);
+            box-shadow: var(--shadow);
+            text-decoration: underline;
+        }
+
+        .official-link span {
+            display: block;
+            margin-top: 0.2rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            font-weight: 400;
+        }
+
+        /* Share & Print */
+        .action-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.1rem;
+            border-radius: var(--radius);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-primary:hover { background: var(--primary-dark); }
+
+        .btn-secondary { background: #e9ecef; color: var(--text); }
+        .btn-secondary:hover { background: #dee2e6; }
+
+        .btn-accent { background: var(--accent); color: var(--primary-dark); }
+        .btn-accent:hover { background: #d49510; }
+
+        .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+        .btn svg { width: 18px; height: 18px; }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: rgba(255,255,255,0.8);
+            padding: 2rem 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer a { color: var(--accent); text-decoration: none; }
+        footer a:hover { text-decoration: underline; }
+
+        /* Print styles */
+        @media print {
+            .navbar, .action-bar, .skip-link, footer { display: none !important; }
+            .hero { background: var(--primary) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .card, .actor-card, .faq-item, table, .warning-box { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; }
+            body { background: white; font-size: 12pt; }
+            main { padding: 0; max-width: 100%; }
+            .section { margin-bottom: 1.5rem; }
+            .timeline::before { background: #333 !important; }
+            .timeline-marker { border-color: #333 !important; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-toggle { display: block; }
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--card-bg);
+                flex-direction: column;
+                padding: 1rem;
+                border-bottom: 1px solid var(--border);
+                box-shadow: var(--shadow);
+                display: none;
+            }
+            .nav-menu.open { display: flex; }
+            .nav-link { padding: 0.75rem 1rem; border-radius: var(--radius); }
+            .timeline { padding-left: 1.5rem; }
+        }
+
+        @media (max-width: 480px) {
+            .hero { padding: 2rem 1rem; }
+            .hero-meta { flex-direction: column; gap: 0.5rem; }
+            .card-grid, .actors-grid { grid-template-columns: 1fr; }
+            .action-bar { flex-direction: column; }
+            .btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main" class="skip-link">Aller au contenu principal</a>
+
+    <nav class="navbar" role="navigation" aria-label="Navigation principale">
+        <div class="nav-container">
+            <a href="#accueil" class="nav-brand" aria-label="Accueil">Élections Cameroun 2027</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="#accueil" class="nav-link" role="menuitem">Accueil</a></li>
+                <li role="none"><a href="#calendrier" class="nav-link" role="menuitem">Calendrier</a></li>
+                <li role="none"><a href="#candidatures" class="nav-link" role="menuitem">Candidatures</a></li>
+                <li role="none"><a href="#campagne" class="nav-link" role="menuitem">Campagne</a></li>
+                <li role="none"><a href="#scrutin" class="nav-link" role="menuitem">Scrutin</a></li>
+                <li role="none"><a href="#resultats" class="nav-link" role="menuitem">Résultats</a></li>
+                <li role="none"><a href="#faq" class="nav-link" role="menuitem">Questions fréquentes</a></li>
+                <li role="none"><a href="#sources" class="nav-link" role="menuitem">Sources officielles</a></li>
+                <li role="none"><a href="#avertissement" class="nav-link" role="menuitem">Avertissement</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="accueil" role="banner">
+        <div class="hero-content">
+            <span class="hero-badge">Guide citoyen • édition 2027</span>
+            <h1>Comprendre les élections municipales et législatives</h1>
+            <p class="hero-subtitle">Les étapes en clair, avec des repères pour vérifier les informations</p>
+            <div class="hero-meta">
+                <div class="hero-meta-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    <span>Date indiquée dans ce guide : dimanche 7 février 2027</span>
+                </div>
+                <div class="hero-meta-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <span>Bureaux de vote : 8 h – 18 h</span>
+                </div>
+                <div class="hero-meta-item">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <span>Organisateur : ELECAM</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" role="main">
+        <aside class="learning-note" aria-label="À retenir">
+            <strong>À retenir :</strong> ce guide aide à comprendre le processus électoral. Il ne remplace pas les communiqués ni les décisions des institutions. Les dates et modalités indiquées ici doivent être vérifiées auprès des sources officielles avant toute démarche.
+        </aside>
+
+        <section class="section" id="reperes" aria-labelledby="reperes-title">
+            <header class="section-header">
+                <h2 class="section-title" id="reperes-title">Le double scrutin, en deux idées</h2>
+                <p class="section-subtitle">Un moyen simple de distinguer les deux votes présentés dans ce guide</p>
+            </header>
+            <div class="concept-grid">
+                <article class="concept-card">
+                    <h3>🏛️ Législatives</h3>
+                    <p>Les électeurs choisissent leurs représentants à l’Assemblée nationale : les députés.</p>
+                </article>
+                <article class="concept-card">
+                    <h3>🏘️ Municipales</h3>
+                    <p>Les électeurs choisissent les conseillers qui siègent au conseil municipal de leur commune.</p>
+                </article>
+            </div>
+            <details class="quiz">
+                <summary>Mini-quiz : où vérifier le lieu de votre bureau de vote ?</summary>
+                <p><strong>Réponse :</strong> auprès d’ELECAM, l’organisme chargé de l’organisation des élections. Utilisez les coordonnées et annonces publiées sur son site officiel ou dans ses antennes locales.</p>
+            </details>
+        </section>
+
+        <div class="action-bar" role="toolbar" aria-label="Actions">
+            <button class="btn btn-primary" onclick="sharePage()" aria-label="Partager cette page">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                Partager
+            </button>
+            <button class="btn btn-secondary" onclick="window.print()" aria-label="Imprimer cette page">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Imprimer
+            </button>
+            <button class="btn btn-accent" onclick="downloadICS()" aria-label="Ajouter au calendrier">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Ajouter au calendrier
+            </button>
+        </div>
+
+        <!-- Frise chronologique -->
+        <section class="section" id="calendrier" aria-labelledby="calendrier-title">
+            <header class="section-header">
+                <h2 class="section-title" id="calendrier-title">Frise chronologique</h2>
+                <p class="section-subtitle">Les grandes étapes du processus électoral, de la convocation du corps électoral à la proclamation des résultats</p>
+            </header>
+            <div class="timeline" role="list" aria-label="Chronologie des élections">
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Lundi 9 novembre 2026</div>
+                    <div class="timeline-content">Convocation du corps électoral par décret présidentiel (n° 2026/345).</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Mercredi 10 novembre 2026</div>
+                    <div class="timeline-content">Ouverture du dépôt des candidatures (début du délai légal de 15 jours).</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Mardi 24 novembre 2026, 23 h 59</div>
+                    <div class="timeline-content">Clôture du dépôt des candidatures.</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">25 novembre – 9 décembre 2026</div>
+                    <div class="timeline-content">Examen et publication des candidatures par ELECAM (15 jours).</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Samedi 23 janvier 2027</div>
+                    <div class="timeline-content">Ouverture de la campagne électorale (15e jour précédant le scrutin).</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Samedi 6 février 2027, minuit</div>
+                    <div class="timeline-content">Clôture de la campagne électorale (durée : 14 jours).</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Dimanche 7 février 2027, 8 h – 18 h</div>
+                    <div class="timeline-content"><strong>Scrutin législatif et municipal</strong> — Vote simultané pour les députés et les conseillers municipaux.</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Au plus tard mercredi 10 février 2027</div>
+                    <div class="timeline-content">Proclamation des résultats des élections municipales (dans les 72 h).</div>
+                </article>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-date">Au plus tard samedi 27 février 2027</div>
+                    <div class="timeline-content">Proclamation des résultats des élections législatives (Conseil constitutionnel, 20 jours max).</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tableau détaillé -->
+        <section class="section" id="tableau" aria-labelledby="tableau-title">
+            <header class="section-header">
+                <h2 class="section-title" id="tableau-title">Calendrier détaillé</h2>
+                <p class="section-subtitle">Tableau complet des étapes, dates, règles et acteurs concernés</p>
+            </header>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Étape</th>
+                            <th scope="col">Dates exactes</th>
+                            <th scope="col">Délai ou règle</th>
+                            <th scope="col">Personnes et organes concernés</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Convocation du corps électoral</td>
+                            <td>Lundi 9 novembre 2026</td>
+                            <td>Décret n° 2026/345 ; délai minimal de 90 jours avant le scrutin</td>
+                            <td>Président de la République, ELECAM, partis politiques, électeurs</td>
+                        </tr>
+                        <tr>
+                            <td>Ouverture des candidatures</td>
+                            <td>Mercredi 10 novembre 2026</td>
+                            <td>Début du délai légal de 15 jours</td>
+                            <td>Partis politiques, candidats titulaires et suppléants</td>
+                        </tr>
+                        <tr>
+                            <td>Clôture des candidatures</td>
+                            <td>Mardi 24 novembre 2026, 23 h 59</td>
+                            <td>15 jours après la convocation</td>
+                            <td>Candidats, partis politiques, ELECAM</td>
+                        </tr>
+                        <tr>
+                            <td>Dépôt municipal</td>
+                            <td>10 au 24 novembre 2026</td>
+                            <td>Dépôt exclusif dans les antennes communales d'ELECAM</td>
+                            <td>Candidats aux conseils municipaux</td>
+                        </tr>
+                        <tr>
+                            <td>Dépôt législatif</td>
+                            <td>10 au 24 novembre 2026</td>
+                            <td>Dépôt à l'agence départementale d'ELECAM ou à la Direction générale des élections</td>
+                            <td>Candidats députés</td>
+                        </tr>
+                        <tr>
+                            <td>Examen des candidatures</td>
+                            <td>25 novembre au 9 décembre 2026</td>
+                            <td>ELECAM dispose de 15 jours</td>
+                            <td>ELECAM, commissions compétentes, partis et candidats</td>
+                        </tr>
+                        <tr>
+                            <td>Ouverture de la campagne</td>
+                            <td>Samedi 23 janvier 2027</td>
+                            <td>15e jour précédant le scrutin</td>
+                            <td>Candidats, partis, médias, ELECAM</td>
+                        </tr>
+                        <tr>
+                            <td>Clôture de la campagne</td>
+                            <td>Samedi 6 février 2027 à minuit</td>
+                            <td>Campagne de 14 jours</td>
+                            <td>Candidats, partis, médias, électeurs</td>
+                        </tr>
+                        <tr>
+                            <td>Scrutin</td>
+                            <td>Dimanche 7 février 2027, 8 h à 18 h</td>
+                            <td>Double scrutin législatif et municipal</td>
+                            <td>Électeurs, bureaux de vote, ELECAM, observateurs</td>
+                        </tr>
+                        <tr>
+                            <td>Résultats municipaux</td>
+                            <td>Au plus tard le mercredi 10 février 2027</td>
+                            <td>Proclamation dans les 72 heures suivant la clôture du scrutin</td>
+                            <td>Commissions de supervision, candidats municipaux</td>
+                        </tr>
+                        <tr>
+                            <td>Résultats législatifs</td>
+                            <td>Au plus tard le samedi 27 février 2027</td>
+                            <td>Conseil constitutionnel : 20 jours maximum après la clôture du scrutin</td>
+                            <td>Conseil constitutionnel, candidats législatifs, partis politiques</td>
+                        </tr>
+                        <tr>
+                            <td>Installation des conseils municipaux</td>
+                            <td>Deuxième mardi suivant la proclamation des résultats municipaux</td>
+                            <td>Première session de plein droit</td>
+                            <td>Conseillers municipaux élus, autorités administratives</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Qui fait quoi -->
+        <section class="section" id="acteurs" aria-labelledby="acteurs-title">
+            <header class="section-header">
+                <h2 class="section-title" id="acteurs-title">Qui fait quoi ?</h2>
+                <p class="section-subtitle">Les acteurs du processus électoral et leurs rôles</p>
+            </header>
+            <div class="actors-grid">
+                <article class="actor-card">
+                    <div class="actor-role">Président de la République</div>
+                    <p class="actor-desc">Convoque le corps électoral par décret.</p>
+                </article>
+                <article class="actor-card">
+                    <div class="actor-role">ELECAM (Elections Cameroon)</div>
+                    <p class="actor-desc">Organise les opérations électorales, reçoit les dossiers, publie les candidatures et supervise le scrutin.</p>
+                </article>
+                <article class="actor-card">
+                    <div class="actor-role">Candidats et partis politiques</div>
+                    <p class="actor-desc">Déposent les candidatures, mènent campagne et peuvent contester les résultats.</p>
+                </article>
+                <article class="actor-card">
+                    <div class="actor-role">Électeurs</div>
+                    <p class="actor-desc">Votent le 7 février 2027.</p>
+                </article>
+                <article class="actor-card">
+                    <div class="actor-role">Commissions de supervision</div>
+                    <p class="actor-desc">Proclament les résultats municipaux.</p>
+                </article>
+                <article class="actor-card">
+                    <div class="actor-role">Conseil constitutionnel</div>
+                    <p class="actor-desc">Proclame les résultats des élections législatives.</p>
+                </article>
+                <article class="actor-card">
+                    <div class="actor-role">Médias et observateurs</div>
+                    <p class="actor-desc">Informent le public et suivent le processus électoral.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Candidatures -->
+        <section class="section" id="candidatures" aria-labelledby="candidatures-title">
+            <header class="section-header">
+                <h2 class="section-title" id="candidatures-title">Candidatures</h2>
+                <p class="section-subtitle">Modalités de dépôt et d'examen des dossiers de candidature</p>
+            </header>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-date">Période de dépôt</div>
+                    <div class="card-title">Du 10 au 24 novembre 2026</div>
+                    <p class="card-desc">Les dossiers doivent être déposés pendant le délai légal de 15 jours suivant la convocation du corps électoral. Clôture le 24 novembre à 23 h 59.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Candidatures municipales</div>
+                    <div class="card-title">Antennes communales d'ELECAM</div>
+                    <p class="card-desc">Dépôt exclusif dans les antennes communales d'ELECAM pour les candidats aux conseils municipaux.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Candidatures législatives</div>
+                    <div class="card-title">Agence départementale ou Direction générale</div>
+                    <p class="card-desc">Dépôt à l'agence départementale d'ELECAM ou à la Direction générale des élections pour les candidats députés.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Examen et publication</div>
+                    <div class="card-title">25 novembre – 9 décembre 2026</div>
+                    <p class="card-desc">ELECAM dispose de 15 jours pour examiner les dossiers et publier la liste des candidatures retenues.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Campagne électorale -->
+        <section class="section" id="campagne" aria-labelledby="campagne-title">
+            <header class="section-header">
+                <h2 class="section-title" id="campagne-title">Campagne électorale</h2>
+                <p class="section-subtitle">Dates, durée et encadrement de la propagande électorale</p>
+            </header>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-date">Ouverture</div>
+                    <div class="card-title">Samedi 23 janvier 2027</div>
+                    <p class="card-desc">La campagne officielle débute le 15e jour précédant le scrutin.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Clôture</div>
+                    <div class="card-title">Samedi 6 février 2027 à minuit</div>
+                    <p class="card-desc">Fin de la période de propagande électorale, veille du scrutin.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Durée</div>
+                    <div class="card-title">14 jours</div>
+                    <p class="card-desc">La campagne électorale s'étend sur deux semaines exactement.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Encadrement</div>
+                    <div class="card-title">Loi et règles ELECAM</div>
+                    <p class="card-desc">La propagande électorale est strictement encadrée par le Code électoral et les directives d'ELECAM.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Jour du scrutin -->
+        <section class="section" id="scrutin" aria-labelledby="scrutin-title">
+            <header class="section-header">
+                <h2 class="section-title" id="scrutin-title">Jour du scrutin</h2>
+                <p class="section-subtitle">Informations pratiques pour le vote du 7 février 2027</p>
+            </header>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-date">Date</div>
+                    <div class="card-title">Dimanche 7 février 2027</div>
+                    <p class="card-desc">Journée unique de vote pour les deux scrutins simultanés.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Horaires</div>
+                    <div class="card-title">8 h – 18 h</div>
+                    <p class="card-desc">Les bureaux de vote ouvrent à 8 heures et ferment à 18 heures. Les électeurs dans la file d'attente à 18 h peuvent voter.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Double scrutin</div>
+                    <div class="card-title">Législatif + Municipal</div>
+                    <p class="card-desc">Les électeurs votent pour les députés à l'Assemblée nationale et les conseillers municipaux.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Résultats</div>
+                    <div class="card-title">Municipaux : ≤ 10 fév / Législatifs : ≤ 27 fév</div>
+                    <p class="card-desc">Proclamation des résultats municipaux sous 72 h, résultats législatifs sous 20 jours par le Conseil constitutionnel.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Résultats -->
+        <section class="section" id="resultats" aria-labelledby="resultats-title">
+            <header class="section-header">
+                <h2 class="section-title" id="resultats-title">Résultats et suites</h2>
+                <p class="section-subtitle">Proclamation, délais et installation des élus</p>
+            </header>
+            <div class="card-grid">
+                <article class="card">
+                    <div class="card-date">Résultats municipaux</div>
+                    <div class="card-title">Au plus tard le 10 février 2027</div>
+                    <p class="card-desc">Proclamation par les commissions de supervision dans les 72 heures suivant la clôture du scrutin.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Résultats législatifs</div>
+                    <div class="card-title">Au plus tard le 27 février 2027</div>
+                    <p class="card-desc">Proclamation par le Conseil constitutionnel, au maximum 20 jours après la clôture du scrutin.</p>
+                </article>
+                <article class="card">
+                    <div class="card-date">Installation des conseils</div>
+                    <div class="card-title">Deuxième mardi après proclamation</div>
+                    <p class="card-desc">Première session de plein droit des conseils municipaux avec les conseillers élus et les autorités administratives.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <header class="section-header">
+                <h2 class="section-title" id="faq-title">Questions fréquentes</h2>
+                <p class="section-subtitle">Réponses aux interrogations les plus courantes</p>
+            </header>
+            <div class="faq-list" role="list">
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-1">
+                        <span>Quand ont lieu les élections municipales et législatives au Cameroun en 2027 ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-1" role="region">
+                        <p>Les élections municipales et législatives se tiendront le <strong>dimanche 7 février 2027</strong>. Les bureaux de vote seront ouverts de <strong>8 h à 18 h</strong>.</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-2">
+                        <span>Qui a convoqué le corps électoral ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-2" role="region">
+                        <p>Le corps électoral a été convoqué par le <strong>Président de la République</strong> par le <strong>décret n° 2026/345 du 9 novembre 2026</strong>.</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-3">
+                        <span>Quelle est la date limite de dépôt des candidatures ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-3" role="region">
+                        <p>La clôture du dépôt des candidatures est fixée au <strong>mardi 24 novembre 2026 à 23 h 59</strong> (délai de 15 jours après la convocation).</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-4">
+                        <span>Où déposer un dossier de candidature municipale ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-4" role="region">
+                        <p>Les candidatures municipales sont déposées <strong>exclusivement dans les antennes communales d'ELECAM</strong>.</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-5">
+                        <span>Où déposer un dossier de candidature législative ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-5" role="region">
+                        <p>Les candidatures législatives sont déposées à <strong>l'agence départementale d'ELECAM</strong> ou à la <strong>Direction générale des élections</strong>.</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-6">
+                        <span>Quand commence et se termine la campagne électorale ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-6" role="region">
+                        <p>La campagne officielle débute le <strong>samedi 23 janvier 2027</strong> et se termine le <strong>samedi 6 février 2027 à minuit</strong>. Elle dure <strong>14 jours</strong>.</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-7">
+                        <span>Quels sont les horaires de vote ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-7" role="region">
+                        <p>Les bureaux de vote ouvrent à <strong>8 h</strong> et ferment à <strong>18 h</strong> le jour du scrutin (dimanche 7 février 2027).</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-8">
+                        <span>Quand seront proclamés les résultats municipaux ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-8" role="region">
+                        <p>Les résultats des élections municipales seront proclamés <strong>au plus tard le mercredi 10 février 2027</strong> (dans les 72 heures suivant la clôture du scrutin) par les commissions de supervision.</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-9">
+                        <span>Quand seront proclamés les résultats législatifs ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-9" role="region">
+                        <p>Les résultats des élections législatives seront proclamés <strong>au plus tard le samedi 27 février 2027</strong> par le Conseil constitutionnel (délai maximum de 20 jours après la clôture du scrutin).</p>
+                    </div>
+                </article>
+                <article class="faq-item" role="listitem">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq-10">
+                        <span>Que se passe-t-il après la proclamation des résultats municipaux ?</span>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer" id="faq-10" role="region">
+                        <p>Les conseils municipaux s'installent lors de leur <strong>première session de plein droit</strong>, le <strong>deuxième mardi suivant la proclamation des résultats municipaux</strong>. Les conseillers municipaux élus siègent sous la présidence des autorités administratives.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="sources" aria-labelledby="sources-title">
+            <header class="section-header">
+                <h2 class="section-title" id="sources-title">Sources officielles à consulter</h2>
+                <p class="section-subtitle">Pour confirmer une date, une procédure, un résultat ou une annonce récente, consultez directement les institutions.</p>
+            </header>
+            <div class="official-links">
+                <a class="official-link" href="https://www.elecam.cm/" target="_blank" rel="noopener noreferrer">
+                    ELECAM
+                    <span>Organisation des élections, inscriptions et informations aux électeurs</span>
+                </a>
+                <a class="official-link" href="https://www.prc.cm/" target="_blank" rel="noopener noreferrer">
+                    Présidence de la République
+                    <span>Décrets et communications de la Présidence</span>
+                </a>
+                <a class="official-link" href="https://minat.gov.cm/" target="_blank" rel="noopener noreferrer">
+                    Ministère de l’Administration territoriale (MINAT)
+                    <span>Informations institutionnelles relatives à l’administration territoriale</span>
+                </a>
+                <a class="official-link" href="https://www.conseil-constitutionnel.cm/" target="_blank" rel="noopener noreferrer">
+                    Conseil constitutionnel
+                    <span>Décisions et communications du Conseil constitutionnel</span>
+                </a>
+                <a class="official-link" href="https://www.spm.gov.cm/" target="_blank" rel="noopener noreferrer">
+                    Services du Premier ministre
+                    <span>Communications des Services du Premier ministre</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Avertissement -->
+        <section class="section" id="avertissement" aria-labelledby="avertissement-title">
+            <header class="section-header">
+                <h2 class="section-title" id="avertissement-title">Avertissement</h2>
+            </header>
+            <div class="warning-box" role="alert">
+                <div class="warning-title">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    Information importante
+                </div>
+                <p>Ce document est un support citoyen de vulgarisation. Il ne se substitue pas à <strong>ELECAM</strong>, au <strong>Gouvernement</strong> ou au <strong>Conseil constitutionnel</strong>. Les dates et procédures reprises dans cette page sont à confirmer auprès des institutions compétentes.</p>
+                <p>En cas de différence ou de mise à jour, les <strong>textes, décisions et communiqués publiés par les institutions officielles prévalent</strong>. Consultez les liens ci-dessus avant de prendre une décision ou d’effectuer une démarche.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>Guide d’information citoyenne — Élections législatives et municipales au Cameroun.</p>
+    </footer>
+
+    <script>
+        // Navigation mobile
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        navToggle?.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+
+        // Fermer le menu au clic sur un lien
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // FAQ accordéon
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.closest('.faq-item');
+                const isOpen = item.classList.toggle('open');
+                btn.setAttribute('aria-expanded', isOpen);
+            });
+        });
+
+        // Partage natif
+        function sharePage() {
+            const data = {
+                title: 'Élections au Cameroun — Guide citoyen 2027',
+                text: 'Comprenez les étapes électorales et vérifiez les dates auprès des institutions officielles.',
+                url: window.location.href
+            };
+            if (navigator.share) {
+                navigator.share(data).catch(() => {});
+            } else {
+                // Fallback : copier l'URL
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    alert('Lien copié dans le presse-papiers !');
+                }).catch(() => {
+                    prompt('Copiez ce lien :', window.location.href);
+                });
+            }
+        }
+
+        // Génération fichier ICS
+        function downloadICS() {
+            const icsContent = `BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elections Cameroun 2027//Calendrier électoral//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Élections municipales et législatives Cameroun 2027
+X-WR-TIMEZONE:Africa/Douala
+BEGIN:VEVENT
+UID:convocation-corps-electoral@elections.cm
+DTSTAMP:20261109T000000Z
+DTSTART;VALUE=DATE:20261109
+SUMMARY:Convocation du corps électoral (Décret n° 2026/345)
+DESCRIPTION:Décret présidentiel convoquant le corps électoral pour les élections municipales et législatives du 7 février 2027.
+END:VEVENT
+BEGIN:VEVENT
+UID:ouverture-candidatures@elections.cm
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20261110
+SUMMARY:Ouverture du dépôt des candidatures
+DESCRIPTION:Début du délai légal de 15 jours pour le dépôt des candidatures municipales et législatives.
+END:VEVENT
+BEGIN:VEVENT
+UID:cloture-candidatures@elections.cm
+DTSTAMP:20261124T235900Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:Clôture du dépôt des candidatures
+DESCRIPTION:Date limite de dépôt des dossiers de candidature (23 h 59).
+END:VEVENT
+BEGIN:VEVENT
+UID:examen-candidatures@elections.cm
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261210
+SUMMARY:Examen et publication des candidatures par ELECAM
+DESCRIPTION:ELECAM dispose de 15 jours pour examiner les dossiers et publier la liste des candidatures retenues.
+END:VEVENT
+BEGIN:VEVENT
+UID:ouverture-campagne@elections.cm
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:Ouverture de la campagne électorale
+DESCRIPTION:Début officiel de la campagne électorale (15e jour précédant le scrutin).
+END:VEVENT
+BEGIN:VEVENT
+UID:cloture-campagne@elections.cm
+DTSTAMP:20270206T235900Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:Clôture de la campagne électorale
+DESCRIPTION:Fin de la période de propagande électorale à minuit.
+END:VEVENT
+BEGIN:VEVENT
+UID:scrutin@elections.cm
+DTSTAMP:20270207T080000Z
+DTSTART:20270207T070000Z
+DTEND:20270207T170000Z
+SUMMARY:Scrutin législatif et municipal
+DESCRIPTION:Vote pour les députés à l'Assemblée nationale et les conseillers municipaux. Bureaux ouverts de 8h à 18h (heure locale).
+END:VEVENT
+BEGIN:VEVENT
+UID:resultats-municipaux@elections.cm
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:Proclamation des résultats municipaux
+DESCRIPTION:Proclamation par les commissions de supervision dans les 72h suivant la clôture du scrutin.
+END:VEVENT
+BEGIN:VEVENT
+UID:resultats-legislatifs@elections.cm
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:Proclamation des résultats législatifs
+DESCRIPTION:Proclamation par le Conseil constitutionnel (20 jours maximum après la clôture du scrutin).
+END:VEVENT
+END:VCALENDAR`;
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'elections-cameroun-2027.ics';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Mise en surbrillance de la section active au scroll
+        const sections = document.querySelectorAll('main section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.id;
+                    navLinks.forEach(link => {
+                        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+                    });
+                }
+            });
+        }, { rootMargin: '-100px 0px -66% 0px' });
+
+        sections.forEach(section => observer.observe(section));
+
+        // Gestion clavier pour les boutons FAQ
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    btn.click();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
